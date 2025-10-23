@@ -1,0 +1,45 @@
+[
+  {
+    "id": 1,
+    "nombre": "Monitor Curvo 27\" QHD",
+    "precio": 389.99,
+    "enOferta": false
+  },
+  {
+    "id": 2,
+    "nombre": "Cámara Mirrorless 4K",
+    "precio": 899.5,
+    "enOferta": true
+  },
+  {
+    "id": 3,
+    "nombre": "Smartwatch Deportivo",
+    "precio": 199.0,
+    "enOferta": false
+  },
+  {
+    "id": 4,
+    "nombre": "Disco SSD NVMe 1TB",
+    "precio": 125.7,
+    "enOferta": true
+  },
+  {
+    "id": 5,
+    "nombre": "Silla Gamer Ergonómica",
+    "precio": 250.0,
+    "enOferta": false
+  },
+  {
+    "id": 6,
+    "nombre": "Teclado Inalámbrico Compacto",
+    "precio": 45.25,
+    "enOferta": true
+  },
+  {
+    "id": 7,
+    "nombre": "Adaptador USB-C Multipuerto",
+    "precio": 59.99,
+    "enOferta": false
+  },
+  { "id": 8, "nombre": "Luz LED Inteligente", "precio": 18.5, "enOferta": true }
+]

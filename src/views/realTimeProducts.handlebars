@@ -1,0 +1,46 @@
+<html lang='es'>
+  <head>
+    <meta charset='UTF-8' />
+    <meta name='viewport' content='width=device-width, initial-scale=1.0' />
+    <title>Productos en Tiempo Real</title>
+  </head>
+  <body>
+
+    <h2>Agregar nuevo producto</h2>
+    <form id='form'>
+      <input type='text' id='nombre' placeholder='Nombre' required />
+      <input type='number' id='precio' placeholder='Precio' required />
+      <label for='enOferta'>En Oferta:</label>
+      <input type='checkbox' id='enOferta' />
+      <button type='submit'>Agregar Producto</button>
+    </form>
+
+    <hr />
+
+    <h2>Lista de Productos</h2>
+    <ul id='productsList' style='padding: 10px;'>
+      {{#each products}}
+        <li style='margin: 10px;'>
+          <strong>{{nombre}}</strong>
+          <p style='display: inline; margin-left: 10px'> ${{precio}}</p>
+          {{#if enOferta}}
+            <strong style='color: green; margin-left: 10px;'>EN OFERTA</strong>
+          {{/if}}
+          <form
+            style='display: inline;'
+            class='deleteForm'
+            productId='{{product.id}}'
+          >
+            <button style='color: red; margin-left: 10px;'>
+              Eliminar
+            </button>
+          </form>
+        </li>
+      {{/each}}
+
+    </ul>
+
+    <script src='/socket.io/socket.io.js'></script>
+    <script src='/client.js'></script>
+  </body>
+</html>
